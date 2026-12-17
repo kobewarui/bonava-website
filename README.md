@@ -1,6 +1,6 @@
 # Bonava Limited website
 
-Static site for [bonava.co.ke](https://bonava.co.ke). Plain HTML/CSS/JS, no build step.
+Static site for [bonava.co.ke](https://bonava.co.ke). Plain HTML/CSS/JS. Pages are generated from `src/`.
 Hosted on GitHub Pages from the `main` branch; the `CNAME` file sets the custom domain.
 
 ## Preview locally
@@ -13,7 +13,8 @@ Then open http://localhost:8125
 
 ## Editing
 
-- Page content: `index.html`
+- Page content: `src/pages/*.html`; shared header, menu and footer: `src/layout.html`
+- After editing anything in `src/`, run `python build.py` and commit the generated pages too
 - Styles: `assets/css/style.css`
 - Photos: `assets/img/` (sources and licences in `CREDITS.md`)
 

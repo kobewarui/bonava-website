@@ -15,6 +15,11 @@
     });
   }
 
+  // Old one-page links (bonava.co.ke/#ict) go to the new pages
+  var moved = { '#ict': 'ict.html', '#construction': 'building-materials.html', '#stationery': 'stationery.html',
+    '#services': 'ict.html#laptops', '#about': 'about.html', '#credentials': 'about.html', '#contact': 'contact.html' };
+  if (document.querySelector('.hero--home') && moved[location.hash]) location.replace(moved[location.hash]);
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
@@ -22,6 +27,12 @@
   // with the details filled in, addressed to info@bonava.co.ke.
   var form = document.getElementById('quote-form');
   if (form) {
+    // contact.html?for=furniture preselects the category
+    var wanted = new URLSearchParams(location.search).get('for');
+    Array.from(form.elements.cat.options).forEach(function (o) {
+      if (wanted && o.dataset.for === wanted) o.selected = true;
+    });
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var f = form.elements;

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bonava Limited | ICT, Construction &amp; Stationery Supplies, Nairobi</title>
-<meta name="description" content="Bonava Limited is a Nairobi-based supplier of ICT equipment, construction materials and stationery. Computers, networking, CCTV, steel, cement, hardware, office and school supplies, plus laptop maintenance, laptop procurement and electrical circuit work.">
-<meta property="og:title" content="Bonava Limited | ICT, Construction &amp; Stationery Supplies">
-<meta property="og:description" content="Nairobi-based supplier of ICT equipment, construction materials and stationery for institutions, contractors and businesses.">
-<meta property="og:image" content="assets/img/hero-construction-site.jpg">
+<title>Bonava Limited | Stationery, ICT, Building Materials &amp; Office Furniture, Nairobi</title>
+<meta name="description" content="Bonava Limited is a reliable Nairobi-based supplier of stationery, ICT equipment, building materials and office furniture in Kenya.">
+<meta property="og:title" content="Bonava Limited | Stationery, ICT, Building Materials &amp; Office Furniture, Nairobi">
+<meta property="og:description" content="Bonava Limited is a reliable Nairobi-based supplier of stationery, ICT equipment, building materials and office furniture in Kenya.">
+<meta property="og:image" content="https://bonava.co.ke/assets/img/nairobi-skyline.jpg">
 <meta name="theme-color" content="#0e2238">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +51,7 @@
 <!-- Header -->
 <header class="header" id="top">
   <div class="wrap header__in">
-    <a class="logo" href="#top" aria-label="Bonava Limited home">
+    <a class="logo" href="index.html" aria-label="Bonava Limited home">
       <svg class="logo__mark" viewBox="0 0 44 44" aria-hidden="true">
         <rect width="44" height="44" rx="9" fill="#0e2238"/>
         <path d="M12 10h11.500c4.600 0 7.500 2.400 7.500 6.100 0 2.300-1.200 4.100-3.100 5 2.700.8 4.300 2.900 4.300 5.800 0 4.300-3.300 7.100-8.500 7.100H12z" fill="#fff"/>
@@ -62,236 +62,64 @@
     </a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav">
-      <a href="#about">About</a>
-      <a href="#ict">ICT</a>
-      <a href="#construction">Construction</a>
-      <a href="#stationery">Stationery</a>
-      <a href="#services">Services</a>
-      <a href="#why">Why Bonava</a>
-      <a class="btn btn--amber nav__cta" href="#contact">Request a Quote</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="stationery.html">Stationery</a>
+      <a href="ict.html">ICT</a>
+      <a href="building-materials.html">Building Materials</a>
+      <a href="office-furniture.html">Office Furniture</a>
+      <a href="about.html">About</a>
+      <a class="btn btn--amber nav__cta" href="contact.html">Request a Quote</a>
     </nav>
   </div>
 </header>
 
 <main>
-
-<!-- Hero -->
-<section class="hero">
-  <img class="hero__bg" src="assets/img/hero-construction-site.jpg" alt="Tower cranes working on a large construction site" fetchpriority="high">
+<section class="hero hero--home">
+  <img class="hero__bg" src="assets/img/nairobi-skyline.jpg" alt="Nairobi city skyline on a clear day" fetchpriority="high">
   <div class="hero__shade"></div>
   <div class="wrap hero__in">
-    <p class="eyebrow eyebrow--light">Stationery · ICT · Construction</p>
     <h1>Your Needs, <em>Delivered.</em></h1>
-    <p class="hero__lead">Bonava Limited is a reliable supplier of quality stationery and office supplies, ICT equipment and construction materials in Kenya, with timely delivery and affordable prices.</p>
+    <p class="hero__lead">Bonava Limited is a reliable supplier of stationery, ICT equipment, building materials and office furniture in Kenya, with timely delivery and affordable prices.</p>
     <div class="hero__cta">
-      <a class="btn btn--amber" href="#contact">Request a Quote <svg class="ico"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn--ghost" href="#ict">See what we supply</a>
+      <a class="btn btn--amber" href="contact.html">Request a Quote <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="tel:+254714404683"><svg class="ico"><use href="#i-phone"/></svg> 0714 404 683</a>
     </div>
   </div>
 </section>
 
-<!-- Promise strip -->
-<section class="strip">
-  <div class="wrap strip__grid">
-    <div class="strip__item"><svg class="ico ico--lg"><use href="#i-layers"/></svg><div><h3>Three divisions, one contact</h3><p>ICT, construction and stationery supply under one roof.</p></div></div>
-    <div class="strip__item"><svg class="ico ico--lg"><use href="#i-doc"/></svg><div><h3>Procurement-ready</h3><p>Formal quotations, delivery notes and invoices on every order.</p></div></div>
-    <div class="strip__item"><svg class="ico ico--lg"><use href="#i-truck"/></svg><div><h3>On time, every time</h3><p>Fast and reliable delivery, for small orders and large tenders.</p></div></div>
+<section class="tiles" aria-label="What we supply">
+  <div class="wrap tiles__grid">
+    <a class="tile" href="stationery.html">
+      <img src="assets/img/stationery-pens.webp" alt="">
+      <span class="tile__body"><b>Stationery</b><span>Pens, paper, files and desk supplies</span><i>View Stationery <svg class="ico"><use href="#i-arrow"/></svg></i></span>
+    </a>
+    <a class="tile" href="ict.html">
+      <img src="assets/img/laptop-user.jpg" alt="">
+      <span class="tile__body"><b>ICT</b><span>Computers, networks, CCTV and laptop repair</span><i>View ICT <svg class="ico"><use href="#i-arrow"/></svg></i></span>
+    </a>
+    <a class="tile" href="building-materials.html">
+      <img src="assets/img/steel-rebar.jpg" alt="">
+      <span class="tile__body"><b>Building Materials</b><span>Steel, cement, hardware and electrical</span><i>View Building Materials <svg class="ico"><use href="#i-arrow"/></svg></i></span>
+    </a>
+    <a class="tile" href="office-furniture.html">
+      <img src="assets/img/furniture-workstation-2.jpg" alt="">
+      <span class="tile__body"><b>Office Furniture</b><span>Desks, chairs, storage and school furniture</span><i>View Office Furniture <svg class="ico"><use href="#i-arrow"/></svg></i></span>
+    </a>
   </div>
 </section>
 
-<!-- About -->
-<section class="section" id="about">
+<section class="section">
   <div class="wrap about">
     <div class="about__media">
-      <img class="about__img about__img--a" src="assets/img/engineer-portrait.jpg" alt="Engineer in a hard hat on a building site" loading="lazy">
-      <img class="about__img about__img--b" src="assets/img/stationery-pens.webp" alt="Pens and highlighters in a desk holder" loading="lazy">
+      <img class="about__img about__img--a" src="assets/img/engineer-portrait.jpg" alt="Engineer in a hard hat beside an electrical installation" loading="lazy">
+      <img class="about__img about__img--b" src="assets/img/furniture-workstation-1.jpg" alt="Four-person office workstation" loading="lazy">
     </div>
     <div class="about__text">
       <p class="eyebrow">About Bonava Limited</p>
-      <h2>A reliable supplier of quality products in Kenya.</h2>
-      <p>Bonava Limited is a reliable supplier of quality stationery and office supplies in Kenya. We serve schools, offices, NGOs, government institutions and businesses with timely delivery and affordable prices.</p>
-      <p>We also supply ICT equipment and construction materials, and carry out laptop maintenance and electrical circuit work. The company was founded in May 2024 and is registered in Kenya (company no. PVT-PJU2GAK5).</p>
-      <div class="mission">
-        <p class="eyebrow">Our mission</p>
-        <p class="mission__text">To supply quality stationery at affordable prices, delivered seamlessly to our clients.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Divisions -->
-<section class="section section--tint" id="ict">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <p class="eyebrow"><span class="num">01</span> ICT Supplies &amp; Services</p>
-        <h2>Technology equipment, supplied and set up.</h2>
-      </div>
-      <p class="sec-head__lead">From a single laptop to a full office fit-out. We supply genuine products with manufacturer warranty and can install, configure and hand over.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <div class="card__img"><img src="assets/img/laptop-user.jpg" alt="Woman working on a laptop at a desk" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Computers &amp; Accessories</h3>
-          <p>Everyday office computing for teams of any size.</p>
-          <ul><li>Laptops, desktops &amp; monitors</li><li>Printers, scanners &amp; copiers</li><li>Toners, cartridges &amp; consumables</li><li>Licensed software</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/fibre-network.jpg" alt="Fibre optic patch cables in a network switch" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Networking &amp; Cabling</h3>
-          <p>The wiring and hardware that keeps you connected.</p>
-          <ul><li>Switches, routers &amp; access points</li><li>Structured cabling (Cat6 &amp; fibre)</li><li>Cabinets, patch panels &amp; trunking</li><li>LAN &amp; Wi-Fi installation</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/server-rack.jpg" alt="Servers mounted in a rack" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Servers &amp; Power Backup</h3>
-          <p>Core infrastructure and protection against outages.</p>
-          <ul><li>Servers &amp; storage</li><li>UPS units &amp; batteries</li><li>Server racks &amp; accessories</li><li>Projectors &amp; conferencing equipment</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/cctv-cameras.jpg" alt="Two CCTV cameras mounted on a pole" loading="lazy"></div>
-        <div class="card__body">
-          <h3>CCTV &amp; Security Systems</h3>
-          <p>Supply and installation for premises of all sizes.</p>
-          <ul><li>CCTV cameras &amp; recorders</li><li>Access control &amp; biometrics</li><li>Alarm &amp; intercom systems</li><li>Maintenance &amp; support</li></ul>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="construction">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <p class="eyebrow"><span class="num">02</span> Construction Supplies</p>
-        <h2>Materials for the site, delivered on schedule.</h2>
-      </div>
-      <p class="sec-head__lead">Building materials and hardware sourced to specification, in the quantities your bill of quantities calls for, and delivered to site.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <div class="card__img"><img src="assets/img/steel-rebar.jpg" alt="Stacked steel reinforcement bars" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Steel &amp; Structural</h3>
-          <p>Reinforcement and structural steel to specification.</p>
-          <ul><li>Reinforcement bars (D8–D32)</li><li>BRC mesh &amp; binding wire</li><li>Hollow sections &amp; angle lines</li><li>Roofing sheets &amp; accessories</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/concrete-blocks.jpg" alt="Concrete blocks and tiles stacked on a site" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Cement, Blocks &amp; Aggregates</h3>
-          <p>The bulk materials every project starts with.</p>
-          <ul><li>Cement &amp; waterproofing</li><li>Building blocks &amp; machine-cut stone</li><li>Sand &amp; ballast</li><li>Tiles &amp; finishes</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/hardware-tools.jpg" alt="Wall display of hand tools in a hardware store" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Hardware, Tools &amp; Paints</h3>
-          <p>General hardware for contractors and maintenance teams.</p>
-          <ul><li>Hand &amp; power tools</li><li>Paints &amp; painting accessories</li><li>Timber, doors &amp; ironmongery</li><li>PPE &amp; site safety gear</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/electrical-works.jpg" alt="Technician in a hard hat working on an electrical panel" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Electrical &amp; Plumbing</h3>
-          <p>Fittings and materials for building services.</p>
-          <ul><li>Cables, conduits &amp; switchgear</li><li>Lighting &amp; fittings</li><li>Pipes, tanks &amp; fittings</li><li>Sanitary ware</li></ul>
-        </div>
-      </article>
-    </div>
-    <p class="note">Don't see what you need? Send us your list or bill of quantities. If it's ICT, construction or stationery related, we can most likely source it.</p>
-  </div>
-</section>
-
-<!-- Stationery -->
-<section class="section section--tint" id="stationery">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <p class="eyebrow"><span class="num">03</span> Stationery &amp; Office Supplies</p>
-        <h2>Quality stationery and office supplies.</h2>
-      </div>
-      <p class="sec-head__lead">We supply all general stationery, including the items below, and all other office and school stationery on order.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <div class="card__img"><img src="assets/img/stationery-pens.webp" alt="Pens and highlighters in a black mesh desk holder" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Pens, Pencils &amp; Colours</h3>
-          <ul><li>Pens, pencils &amp; rulers</li><li>Erasers &amp; sharpeners</li><li>Markers &amp; highlighters</li><li>Crayons &amp; colour pencils</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/stationery-notebooks.webp" alt="Stack of spiral-bound notebooks" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Paper, Books &amp; Printing</h3>
-          <ul><li>Exercise books, notebooks &amp; diaries</li><li>Photocopy paper (A4 &amp; A3)</li><li>Manila papers &amp; envelopes</li><li>Toners, inks &amp; printing papers</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/stationery-files.webp" alt="Row of coloured box files on a shelf" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Files &amp; Registers</h3>
-          <ul><li>Office files &amp; folders</li><li>Box files</li><li>Spring files</li><li>Registers</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/stationery-desk.jpg" alt="Stapler, tape dispenser, pins and pens laid out on a white desk" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Desk Essentials</h3>
-          <ul><li>Staplers, pins &amp; paper clips</li><li>Glue &amp; cellotape</li><li>Scissors</li><li>Other office &amp; school items on order</li></ul>
-        </div>
-      </article>
-    </div>
-    <p class="sec-cta"><a class="btn btn--amber" href="#contact">Send your stationery list <svg class="ico"><use href="#i-arrow"/></svg></a></p>
-  </div>
-</section>
-
-<!-- Technical services -->
-<section class="section" id="services">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <p class="eyebrow"><span class="num">04</span> Technical Services</p>
-        <h2>We don't just deliver. We fix, source and wire.</h2>
-      </div>
-      <p class="sec-head__lead">Alongside supply, our technicians look after the laptops you already own, source new ones to your specification, and carry out electrical circuit work on site.</p>
-    </div>
-    <div class="cards cards--3">
-      <article class="card">
-        <div class="card__img"><img src="assets/img/laptop-repair.jpg" alt="Technician's hands repairing the inside of a laptop with a screwdriver" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Laptop Maintenance &amp; Repair</h3>
-          <p>Keep your machines working and your people productive.</p>
-          <ul><li>Diagnosis &amp; fault repair</li><li>Screen, keyboard &amp; battery replacement</li><li>RAM &amp; SSD upgrades</li><li>Cleaning, servicing &amp; software setup</li><li>Routine maintenance for offices &amp; schools</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/laptop-supply.jpg" alt="New laptop open on a white surface" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Laptop Procurement</h3>
-          <p>The right laptops for your budget, sourced for you.</p>
-          <ul><li>Advice on specifications</li><li>Single units or bulk orders</li><li>Genuine products with warranty</li><li>Setup &amp; software installation before handover</li><li>Delivery with full documentation</li></ul>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/img/electrical-circuits.jpg" alt="Electrician testing circuits in an electrical panel with a multimeter" loading="lazy"></div>
-        <div class="card__body">
-          <h3>Electrical Circuits &amp; Wiring</h3>
-          <p>Circuit work for homes, offices and building sites.</p>
-          <ul><li>Circuit installation &amp; wiring</li><li>Distribution boards &amp; circuit breakers</li><li>Sockets, switches &amp; lighting points</li><li>Fault finding &amp; repairs</li><li>Testing before handover</li></ul>
-        </div>
-      </article>
+      <h2>A reliable supplier of quality products in Kenya</h2>
+      <p>We serve schools, offices, NGOs, government institutions and businesses with timely delivery and affordable prices.</p>
+      <p>The company was founded in May 2024, is registered in Kenya and has its office on Mfangano Street, Nairobi.</p>
+      <p><a class="btn btn--navy" href="about.html">More about us <svg class="ico"><use href="#i-arrow"/></svg></a></p>
     </div>
   </div>
 </section>
@@ -316,98 +144,23 @@
   </div>
 </section>
 
-<!-- Sectors + Credentials -->
-<section class="section section--tint" id="credentials">
-  <div class="wrap two">
-    <div>
-      <p class="eyebrow">Our clients</p>
-      <h2>Who we serve.</h2>
-      <ul class="chips">
-        <li>Schools</li>
-        <li>Offices</li>
-        <li>NGOs</li>
-        <li>Government institutions</li>
-        <li>Businesses</li>
-        <li>Building contractors</li>
-      </ul>
-    </div>
-    <div class="creds">
-      <h3><svg class="ico"><use href="#i-doc"/></svg> Company documents</h3>
-      <p>Available to procurement teams on request:</p>
-      <ul>
-        <li>Certificate of Incorporation</li>
-        <li>KRA PIN &amp; Tax Compliance Certificate</li>
-        <li>Business permit</li>
-        <li>CR12</li>
-        <li>AGPO Certificate</li>
-        <li>NCA Registration</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- CTA band -->
 <section class="band">
-  <img class="band__bg" src="assets/img/nairobi-skyline.jpg" alt="Nairobi city skyline on a clear day" loading="lazy">
-  <div class="band__shade"></div>
   <div class="wrap band__in">
     <h2>Have a tender, RFQ or shopping list?</h2>
     <p>Send it over and we will come back to you with a quotation.</p>
     <div class="hero__cta">
-      <a class="btn btn--amber" href="mailto:info@bonava.co.ke?subject=Request%20for%20Quotation">Email your requirement <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--amber" href="contact.html">Request a Quote <svg class="ico"><use href="#i-arrow"/></svg></a>
       <a class="btn btn--ghost" href="tel:+254714404683"><svg class="ico"><use href="#i-phone"/></svg> 0714 404 683</a>
       <a class="btn btn--ghost" href="tel:+254727645546"><svg class="ico"><use href="#i-phone"/></svg> 0727 645 546</a>
     </div>
   </div>
 </section>
-
-<!-- Contact -->
-<section class="section" id="contact">
-  <div class="wrap contact">
-    <div class="contact__info">
-      <p class="eyebrow">Contact us</p>
-      <h2>Let's talk about what you need.</h2>
-      <p>Reach us by phone or email, or visit our office in the Nairobi CBD.</p>
-      <ul class="contact__list">
-        <li><span class="contact__ico"><svg class="ico"><use href="#i-pin"/></svg></span><div><b>Office</b>Info House, 5th Floor, Room 5<br>Mfangano Street, Nairobi<br><a href="https://www.google.com/maps/search/?api=1&query=Info+House+Mfangano+Street+Nairobi" target="_blank" rel="noopener">Open in Google Maps</a></div></li>
-        <li><span class="contact__ico"><svg class="ico"><use href="#i-box"/></svg></span><div><b>Postal address</b>P.O. Box 518-00100, Nairobi</div></li>
-        <li><span class="contact__ico"><svg class="ico"><use href="#i-phone"/></svg></span><div><b>Phone</b><a href="tel:+254714404683">0714 404 683</a><br><a href="tel:+254727645546">0727 645 546</a></div></li>
-        <li><span class="contact__ico"><svg class="ico"><use href="#i-mail"/></svg></span><div><b>Email</b><a href="mailto:info@bonava.co.ke">info@bonava.co.ke</a></div></li>
-        <li><span class="contact__ico"><svg class="ico"><use href="#i-clock"/></svg></span><div><b>Hours</b>Mon – Sat, 8:00am – 5:00pm</div></li>
-      </ul>
-    </div>
-    <form class="quote" id="quote-form">
-      <h3>Request a quotation</h3>
-      <p class="quote__hint">Fill this in and your email app will open with the details ready to send to us.</p>
-      <div class="quote__row">
-        <label>Your name<input name="name" required autocomplete="name"></label>
-        <label>Organisation<input name="org" autocomplete="organization"></label>
-      </div>
-      <div class="quote__row">
-        <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
-        <label>Category
-          <select name="cat">
-            <option>ICT supplies</option>
-            <option>Construction supplies</option>
-            <option>Stationery &amp; office supplies</option>
-            <option>Laptop maintenance or procurement</option>
-            <option>Electrical circuits &amp; wiring</option>
-            <option>More than one of these</option>
-          </select>
-        </label>
-      </div>
-      <label>What do you need?<textarea name="msg" rows="5" required placeholder="Items, quantities, delivery location and any deadline"></textarea></label>
-      <button class="btn btn--amber btn--block" type="submit">Prepare email <svg class="ico"><use href="#i-arrow"/></svg></button>
-    </form>
-  </div>
-</section>
-
 </main>
 
 <footer class="footer">
   <div class="wrap footer__grid">
     <div>
-      <a class="logo logo--light" href="#top">
+      <a class="logo logo--light" href="index.html">
         <svg class="logo__mark" viewBox="0 0 44 44" aria-hidden="true">
           <rect width="44" height="44" rx="9" fill="#fff"/>
           <path d="M12 10h11.500c4.600 0 7.500 2.400 7.500 6.100 0 2.300-1.200 4.100-3.100 5 2.700.8 4.300 2.900 4.300 5.800 0 4.300-3.300 7.100-8.500 7.100H12z" fill="#0e2238"/>
@@ -417,30 +170,21 @@
         <span class="logo__text"><b>BONAVA</b><i>LIMITED</i></span>
       </a>
       <p class="footer__slogan">Your Needs, Delivered.</p>
-      <p class="footer__about">Supplier of ICT equipment, construction materials and stationery, based in Nairobi, Kenya.</p>
+      <p class="footer__about">Supplier of ICT equipment, building materials, stationery and office furniture, based in Nairobi, Kenya.</p>
     </div>
     <div>
-      <h4>ICT</h4>
-      <a href="#ict">Computers &amp; accessories</a>
-      <a href="#ict">Networking &amp; cabling</a>
-      <a href="#ict">Servers &amp; power backup</a>
-      <a href="#ict">CCTV &amp; security</a>
-      <a href="#services">Laptop repair &amp; procurement</a>
+      <h4>What we supply</h4>
+      <a href="stationery.html">Stationery</a>
+      <a href="ict.html">ICT</a>
+      <a href="building-materials.html">Building Materials</a>
+      <a href="office-furniture.html">Office Furniture</a>
     </div>
     <div>
-      <h4>Construction</h4>
-      <a href="#construction">Steel &amp; structural</a>
-      <a href="#construction">Cement, blocks &amp; aggregates</a>
-      <a href="#construction">Hardware, tools &amp; paints</a>
-      <a href="#construction">Electrical &amp; plumbing</a>
-      <a href="#services">Electrical circuits &amp; wiring</a>
-    </div>
-    <div>
-      <h4>Stationery</h4>
-      <a href="#stationery">Pens, pencils &amp; colours</a>
-      <a href="#stationery">Paper, books &amp; printing</a>
-      <a href="#stationery">Files &amp; registers</a>
-      <a href="#stationery">Desk essentials</a>
+      <h4>Company</h4>
+      <a href="about.html">About us</a>
+      <a href="contact.html">Contact &amp; quotations</a>
+      <a href="ict.html#laptops">Laptop repair &amp; procurement</a>
+      <a href="building-materials.html#electrical">Electrical circuits &amp; wiring</a>
     </div>
     <div>
       <h4>Contact</h4>
