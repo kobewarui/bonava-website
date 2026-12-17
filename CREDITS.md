@@ -7,7 +7,7 @@ are Unsplash+ (paid) images.
 
 | File (assets/img/) | Used for | Photographer | Source |
 |---|---|---|---|
-| hero-construction-site.jpg | Hero background | @hackingtosh | https://unsplash.com/photos/kdIsPbi7uOs |
+| hero-construction-site.jpg | Spare (not currently used) | @hackingtosh | https://unsplash.com/photos/kdIsPbi7uOs |
 | nairobi-skyline.jpg | "Have a tender…" band | @imsogabriel | https://unsplash.com/photos/IaJm3mq0F5o |
 | engineer-portrait.jpg | About section | @emmages | https://unsplash.com/photos/zWOgsj3j0wA |
 | electrical-works.jpg | Electrical & Plumbing card | @emmages | https://unsplash.com/photos/-0-kl1BjvFc |
@@ -15,9 +15,9 @@ are Unsplash+ (paid) images.
 | laptop-user.jpg | Spare (not currently used) | @spintracer | https://unsplash.com/photos/HA-0i0E7sq4 |
 | server-rack.jpg | Servers & Power Backup card | Kevin Ache (@kevinache) | https://unsplash.com/photos/2JJ3wBHu4_0 |
 | cctv-cameras.jpg | CCTV & Security card | @jaqbovsky | https://unsplash.com/photos/oQD9uq4Rd4I |
-| steel-rebar.jpg | Steel & Structural card | @5milliseconds | https://unsplash.com/photos/KS6YES3Djmc |
-| concrete-blocks.jpg | Cement, Blocks & Aggregates card | Trương Tuyết Ly (@liliantruong2603) | https://unsplash.com/photos/OCwOh2tst24 |
-| hardware-tools.jpg | Hardware, Tools & Paints card | Darien Attridge (@dariendesigns) | https://unsplash.com/photos/ciY4tc7539I |
+| steel-rebar.jpg | Spare (not currently used) | @5milliseconds | https://unsplash.com/photos/KS6YES3Djmc |
+| concrete-blocks.jpg | Spare (not currently used) | Trương Tuyết Ly (@liliantruong2603) | https://unsplash.com/photos/OCwOh2tst24 |
+| hardware-tools.jpg | Spare (not currently used) | Darien Attridge (@dariendesigns) | https://unsplash.com/photos/ciY4tc7539I |
 | technician.jpg | Why Bonava section | Valentin Lacoste (@valentinlacoste) | https://unsplash.com/photos/ufT32_VFS-I |
 | laptop-repair.jpg | Laptop Maintenance & Repair card | Samsung Memory (@samsungmemory) | https://unsplash.com/photos/6RcDLyy0s1I |
 | laptop-supply.jpg | Spare (not currently used) | @eroneko11 | https://unsplash.com/photos/i5UV2HpITYA |
@@ -38,12 +38,15 @@ Found through [Openverse](https://openverse.org) and downloaded on 2026-12-17. A
 | furniture-school.webp | School & Training Furniture card | Not named (via rawpixel) | https://www.rawpixel.com/image/5912705/image-public-domain-free-design |
 | furniture-sofas.jpg | Other Furniture card | Breather (via StockSnap) | https://stocksnap.io/photo/interior-design-QF8DAID6O0 |
 | stationery-hero.jpg | Stationery page header | Artsy Crafty (via StockSnap) | https://stocksnap.io/photo/colorful-pencils-QDZA8FBZYI |
+| building-paint.webp | Paints, Doors & Finishes card | Not named (via rawpixel) | https://www.rawpixel.com/image/5920701/free-public-domain-cc0-photo |
 
 ## Photos supplied by Bonava
 
 Sent by the client on 2026-12-17 for use on the site. Their original source was not stated:
 `furniture-executive-desk-*.jpg`, `furniture-executive-chair-*.jpg`, `furniture-cabinet-*.jpg`,
-`furniture-workstation-*.jpg`, `stationery-paper.jpg`, `ict-*.jpg`.
+`furniture-workstation-*.jpg`, `stationery-paper.jpg`, `ict-*.jpg`, `building-*.jpg`
+(`building-cement.jpg` and `building-roofing.jpg` are crops of `building-site-materials.jpg`).
+
 
 Note: the other photos are stock photos, not photos of Bonava's own staff, stock or projects. Replace them with
 the company's own photos when available.

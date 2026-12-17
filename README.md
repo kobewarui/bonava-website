@@ -22,6 +22,6 @@ The quote form has no backend; it opens the visitor's email app addressed to inf
 
 ## Still open
 
-- Product lists on the ICT and construction cards are drafts; trim to the real range.
+- The ICT page wording is a draft until the ICT company profile arrives.
 - The "B" logo is a proposal; swap in the company logo when there is one.
 - Replace stock photos with the company's own when available.
