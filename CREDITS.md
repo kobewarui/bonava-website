@@ -12,7 +12,7 @@ are Unsplash+ (paid) images.
 | engineer-portrait.jpg | About section | @emmages | https://unsplash.com/photos/zWOgsj3j0wA |
 | electrical-works.jpg | Electrical & Plumbing card | @emmages | https://unsplash.com/photos/-0-kl1BjvFc |
 | fibre-network.jpg | About section, Networking card | @kirill2020 | https://unsplash.com/photos/eVWWr6nmDf8 |
-| laptop-user.jpg | Computers & Accessories card | @spintracer | https://unsplash.com/photos/HA-0i0E7sq4 |
+| laptop-user.jpg | Spare (not currently used) | @spintracer | https://unsplash.com/photos/HA-0i0E7sq4 |
 | server-rack.jpg | Servers & Power Backup card | Kevin Ache (@kevinache) | https://unsplash.com/photos/2JJ3wBHu4_0 |
 | cctv-cameras.jpg | CCTV & Security card | @jaqbovsky | https://unsplash.com/photos/oQD9uq4Rd4I |
 | steel-rebar.jpg | Steel & Structural card | @5milliseconds | https://unsplash.com/photos/KS6YES3Djmc |
@@ -20,7 +20,7 @@ are Unsplash+ (paid) images.
 | hardware-tools.jpg | Hardware, Tools & Paints card | Darien Attridge (@dariendesigns) | https://unsplash.com/photos/ciY4tc7539I |
 | technician.jpg | Why Bonava section | Valentin Lacoste (@valentinlacoste) | https://unsplash.com/photos/ufT32_VFS-I |
 | laptop-repair.jpg | Laptop Maintenance & Repair card | Samsung Memory (@samsungmemory) | https://unsplash.com/photos/6RcDLyy0s1I |
-| laptop-supply.jpg | Laptop Procurement card | @eroneko11 | https://unsplash.com/photos/i5UV2HpITYA |
+| laptop-supply.jpg | Spare (not currently used) | @eroneko11 | https://unsplash.com/photos/i5UV2HpITYA |
 | electrical-circuits.jpg | Electrical Circuits & Wiring card | @toolmash | https://unsplash.com/photos/PkHf7BUWbtk |
 | scaffolding.jpg | Spare (not currently used) | Mister Paps (@themisterpaps) | https://unsplash.com/photos/nwd7YaH9g_c |
 
@@ -43,7 +43,7 @@ Found through [Openverse](https://openverse.org) and downloaded on 2026-12-17. A
 
 Sent by the client on 2026-12-17 for use on the site. Their original source was not stated:
 `furniture-executive-desk-*.jpg`, `furniture-executive-chair-*.jpg`, `furniture-cabinet-*.jpg`,
-`furniture-workstation-*.jpg`, `stationery-paper.jpg`.
+`furniture-workstation-*.jpg`, `stationery-paper.jpg`, `ict-*.jpg`.
 
 Note: the other photos are stock photos, not photos of Bonava's own staff, stock or projects. Replace them with
 the company's own photos when available.
