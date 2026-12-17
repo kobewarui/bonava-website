@@ -1,6 +1,6 @@
 # Photo credits
 
-All photographs are real photos from [Unsplash](https://unsplash.com), downloaded on 2026-11-11 and
+Except for the stationery photos listed separately below, all photographs are real photos from [Unsplash](https://unsplash.com), downloaded on 2026-11-11 and
 used under the [Unsplash License](https://unsplash.com/license) (free for commercial use, no
 permission or attribution required; credit given here as a courtesy). None are AI-generated and none
 are Unsplash+ (paid) images.
@@ -23,6 +23,18 @@ are Unsplash+ (paid) images.
 | laptop-supply.jpg | Laptop Procurement card | @eroneko11 | https://unsplash.com/photos/i5UV2HpITYA |
 | electrical-circuits.jpg | Electrical Circuits & Wiring card | @toolmash | https://unsplash.com/photos/PkHf7BUWbtk |
 | scaffolding.jpg | Spare (not currently used) | Mister Paps (@themisterpaps) | https://unsplash.com/photos/nwd7YaH9g_c |
+
+## Stationery photos
+
+Found through [Openverse](https://openverse.org) and downloaded on 2026-12-17. All are public domain
+([CC0](https://creativecommons.org/publicdomain/zero/1.0/)): free for commercial use, no attribution required.
+
+| File (assets/img/) | Used for | Photographer | Source |
+|---|---|---|---|
+| stationery-pens.webp | Pens, Pencils & Colours card | Not named (via rawpixel) | https://www.rawpixel.com/image/6033773/photo-image-background-public-domain-pencils |
+| stationery-notebooks.webp | Paper, Books & Printing card | Not named (via rawpixel) | https://www.rawpixel.com/image/5908233/image-paper-book-public-domain |
+| stationery-files.webp | Files & Registers card | Not named (via rawpixel) | https://www.rawpixel.com/image/5904070/free-public-domain-cc0-photo |
+| stationery-desk.jpg | Desk Essentials card | Matt Moloney (via StockSnap) | https://stocksnap.io/photo/office-supplies-H2ENNMXKNZ |
 
 Note: these are stock photos, not photos of Bonava's own staff, stock or projects. Replace them with
 the company's own photos when available.
